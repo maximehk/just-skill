@@ -5,8 +5,7 @@ A Gemini CLI skill for creating and maintaining `justfiles` with correct groupin
 ## Installation
 
 ```bash
-cd $HOME/.gemini/skills
-git clone https://girhub.com/maximehk/just-skill
+gemini skills install https://github.com/maximehk/just-skill.git
 ```
 
 ## Features
